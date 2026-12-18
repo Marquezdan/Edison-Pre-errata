@@ -17,7 +17,7 @@ Pronto: as cartas, as imagens, as banlists e o **Stardust Server** já aparecem 
 ## Jogando
 
 - Em **Online**, escolha o servidor **Stardust Server**.
-- Ao criar a sala, use a banlist **Stardust Edison** ou **Stardust HAT** e **Allowed Cards: All**.
+- Ao criar a sala, use a banlist **Stardust Edison**, **Stardust HAT** ou **Stardust GOAT** e **Allowed Cards: All**.
 - O servidor aplica sozinho as regras do formato (Master Rule, tamanho dos decks, regra do 0 ATK etc.) e recusa salas criadas com listas Stardust desatualizadas. Se aparecer esse aviso, baixe o pacote de novo.
 - A banlist **2010.03 Edison OF** continua disponível para quem ainda não atualizou.
 
@@ -43,6 +43,8 @@ Pronto: as cartas, as imagens, as banlists e o **Stardust Server** já aparecem 
 | Skull Meister | | ✔ |
 | Effect Veiler | | ✔ |
 
+No **Stardust GOAT**: Sacred Crane (o controlador da carta compra) e, no servidor, efeitos Flip ficam com quem virou o monstro mesmo que o controle mude antes de ativar.
+
 No jogo elas aparecem com **(Pre-Errata)** no nome. Os dois jogadores precisam ter o pacote instalado.
 
 O arquivo `config/user_configs.json` substitui a sua lista de servidores do EDOPro (ela fica com o Evolution Server e o Stardust Server). Se você tinha outros servidores cadastrados, cadastre-os de novo.
@@ -66,7 +68,7 @@ Done: cards, images, banlists and the **Stardust Server** are ready. Repeat thes
 ### Playing
 
 - In **Online**, pick **Stardust Server**.
-- Create the room with the **Stardust Edison** or **Stardust HAT** banlist and **Allowed Cards: All**.
+- Create the room with the **Stardust Edison**, **Stardust HAT** or **Stardust GOAT** banlist and **Allowed Cards: All**.
 - The server enforces the format rules automatically and refuses rooms created with outdated Stardust banlists. If you see that message, download the pack again.
 - The **2010.03 Edison OF** banlist is still available for players who have not updated yet.
 
